@@ -1,1 +1,1 @@
-[Project intro in Reveal](https://matt-chv.github.io/aiwatermeter/reveal/aiwm_intro.html)
+[Project intro in Reveal](https://matt-chv.github.io/AIWaterMeter/reveal/aiwm_intro.html#/)
